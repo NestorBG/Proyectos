@@ -2,37 +2,43 @@
 Mis primeros proyectos de programación y P.O.O
 
 
-**1. Gestor de tareas por consola (semana 1)**
+**1. Adivina el número (días 1-4)**
+El programa piensa un número entre 1 y 100 y tú lo adivinas con pistas ("más alto", "más bajo"). Al final muestra los intentos que has necesitado.
 
-Un menú donde añades, listas, marcas como hecha y borras tareas.
+Usas: Random, do-while, if / else if, Scanner, funciones.
+Retos: límite de intentos, niveles de dificultad con switch, volver a jugar.
+🔎 Nada nuevo. Es el calentamiento.
 
-- Aprendes: clases y objetos (POO), `ArrayList`, `Scanner`, organizar código en métodos.
-- Reto extra: prioridades y filtrar por estado.
+**2. Cajero automático (días 5-9)**
+Menú con consultar saldo, ingresar y retirar, con PIN de 3 intentos y validación de que no retiras más de lo que tienes.
 
-**2. Agenda de contactos con ficheros (semana 2)**
+Usas: do-while + switch (igual que en tus apuntes), double, funciones que reciben y devuelven el saldo.
+Reto: guardar los últimos 5 movimientos en un array.
+🔎 Investiga: cómo comparar un String (el PIN) con .equals() y no con ==.
 
-Lo mismo que el anterior, pero los datos se guardan en un archivo (CSV o texto) y siguen ahí al cerrar el programa.
+**3. Estadísticas de notas (días 10-14)**
+Pides las notas de N alumnos y calculas la media, la máxima, la mínima, cuántos aprueban y cuántos suspenden.
 
-- Aprendes: lectura y escritura de ficheros, excepciones (`try/catch`), y por qué hace falta persistir datos. Esto te hará entender para qué sirven las bases de datos.
+Usas: arrays, for, for-each, mayor y menor con posición (como en tus apuntes).
+Retos: ordenar las notas y mostrar la clasificación con el if / else if de calificaciones.
+🔎 Investiga: el algoritmo de ordenación burbuja (y Arrays.sort() como atajo) y los arrays de String para los nombres.
 
-**3. Control de gastos personales (semana 3)**
+**4. Tres en raya (días 15-20)**
+Dos jugadores por turnos en un tablero 3x3, con detección de ganador y empate.
 
-Registras gastos con categoría y fecha, y el programa calcula totales por categoría y por mes.
+Usas: matrices, bucles anidados, do-while, funciones (mostrarTablero, hayGanador...).
+Retos: tablero de tamaño variable o jugar contra el ordenador con Random.
+🔎 Investiga: matrices de char ('X', 'O') y cómo comparar caracteres. Es muy parecido a lo que ya sabes.
 
-- Aprendes: `HashMap`, herencia e interfaces, `LocalDate`, y un poco de `streams`.
+**5. Inventario de una tienda con arrays paralelos (días 21-26)**
+Menú para añadir producto, buscar por nombre, mostrar todos, vender (restar stock) y eliminar. Usas tres arrays a la vez: String[] nombres, int[] stock y double[] precios, donde la misma posición es el mismo producto.
 
-**4. Mini tienda o inventario con arquitectura por capas (semana 4)**
+Usas: todo lo anterior. Para eliminar, desplazas elementos, igual que en tu ejercicio de desplazar.
+🔎 Investiga: .equalsIgnoreCase() para buscar sin importar mayúsculas y cómo llevar un contador de "productos actuales" cuando el array tiene tamaño fijo.
+Este proyecto te hará notar un problema: un array no puede crecer. Eso lleva al siguiente.
 
-Productos, stock y ventas, pero separando el código en `modelo`, `servicio` y `repositorio`.
+**6. El mismo inventario con ArrayList y una clase (días 27-31)**
+Rehaces el proyecto 5, pero ahora creas una clase Producto (nombre, stock, precio) y guardas los productos en un ArrayList<Producto>.
 
-- Aprendes: así se estructura un backend real. Si algún día cambias el fichero por una base de datos, solo tocarás la capa de repositorio.
-
-**5. Consumir una API pública (semana 5)**
-
-Un programa que consulta una API gratuita (el tiempo, cotizaciones, datos de países...) con `HttpClient` y muestra los datos procesados.
-
-- Aprendes: qué es HTTP, qué es JSON y cómo hablan entre sí los programas (usa Jackson o Gson para parsearlo).
-
-**6. Tu propia API REST (semana 6)**
-
-Conviertes el proyecto 4 (o el 1) en una API con endpoints (`GET /productos`, `POST /productos`...). Para empezar, usa **Javalin** o **Spring Boot**; Javalin es mucho más simple, Spring Boot es lo que más se usa en el mundo laboral. Los datos pueden seguir en memoria o en fichero.
+🔎 Investiga: clases y objetos (atributos, constructor, getters) y ArrayList (add, get, remove, size). Tus apuntes ya mencionan ArrayList como solución al tamaño fijo.
+Este es el puente hacia el backend: a partir de aquí viene la POO, ficheros, bases de datos y SQL.
